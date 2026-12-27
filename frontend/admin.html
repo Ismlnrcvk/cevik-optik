@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin — Çevik Optik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-chrome="none" data-no-footer="1">
+  <div class="admin-shell">
+    <aside class="admin-side">
+      <a class="logo" href="index.html" style="margin-bottom:24px;color:#fff">
+        <span class="logo-mark">◎</span>
+        <div>Çevik Optik<span style="color:#b7b2a8">Yönetim</span></div>
+      </a>
+      <button class="on" data-admin="dash">Özet</button>
+      <button data-admin="reports">Raporlar</button>
+      <button data-admin="products">Ürünler</button>
+      <button data-admin="brands">Markalar</button>
+      <button data-admin="orders">Siparişler</button>
+      <button data-admin="users">Kullanıcılar</button>
+      <button data-admin="campaigns">Kampanyalar</button>
+      <button data-admin="sales">Satış</button>
+      <button data-admin="phases">Admin denetimi</button>
+      <a href="index.html">Vitrine dön</a>
+      <button id="admin-out">Çıkış</button>
+    </aside>
+    <main class="admin-main">
+      <div class="tiny">Yönetici paneli</div>
+      <h1 style="font-size:2.2rem" id="admin-title">Özet</h1>
+      <section class="admin-pane on" id="admin-dash"></section>
+      <section class="admin-pane" id="admin-reports"></section>
+      <section class="admin-pane" id="admin-products"></section>
+      <section class="admin-pane" id="admin-brands"></section>
+      <section class="admin-pane" id="admin-orders"></section>
+      <section class="admin-pane" id="admin-users"></section>
+      <section class="admin-pane" id="admin-campaigns"></section>
+      <section class="admin-pane" id="admin-sales"></section>
+      <section class="admin-pane" id="admin-phases"></section>
+    </main>
+  </div>
+  <script src="js/api.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/uploads.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

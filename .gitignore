@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.production
+.env.production.local
+npm-debug.log*
+*.local
+coverage/
+backups/
+*.dump
+
+# Yerel dosyalar
+~$*
+*.pptx
+onceki-surum-yedegi.zip
+Claude outputs/

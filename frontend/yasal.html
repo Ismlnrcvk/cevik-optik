@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yasal metinler — Çevik Optik</title>
+  <meta name="description" content="Çevik Optik KVKK, gizlilik, çerez, mesafeli satış, cayma ve iade metinleri." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .legal-notice { padding: 18px 20px; border-left: 5px solid var(--gold-2); margin: 24px 0; }
+    .legal-layout { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 22px; align-items: start; }
+    .legal-nav { position: sticky; top: 110px; padding: 14px; }
+    .legal-nav a { display: block; padding: 10px 12px; border-radius: 12px; color: var(--muted); font-weight: 700; font-size: .88rem; }
+    .legal-nav a:hover, .legal-nav a:focus-visible { background: var(--sage-soft); color: var(--ink); outline: none; }
+    .legal-document { display: grid; gap: 18px; }
+    .legal-section { padding: 26px; scroll-margin-top: 120px; }
+    .legal-section:target { border-color: var(--sage); box-shadow: 0 0 0 4px rgba(107, 144, 128, .14), var(--shadow-sm); }
+    .legal-section h3 { margin-top: 24px; }
+    .legal-section h3:first-of-type { margin-top: 12px; }
+    .legal-section li { margin-bottom: 7px; }
+    .legal-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+    .placeholder { padding: 2px 6px; border-radius: 6px; background: #f3eadb; color: #765b31; font-weight: 700; }
+    .contact-box, .consent-example { padding: 18px; margin-top: 18px; background: var(--sage-soft); border-radius: var(--radius-sm); }
+    .check-row { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; }
+    .check-row input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--sage-deep); }
+    .check-row label { font-weight: 700; cursor: pointer; }
+    .legal-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+    .legal-table th, .legal-table td { padding: 10px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .legal-table th { background: var(--bg-2); }
+    .review-callout { padding: 14px 16px; border-radius: var(--radius-sm); background: #f6e4e0; color: #74372c; }
+    .back-top { display: inline-flex; margin-top: 12px; font-weight: 700; color: var(--sage-deep); }
+    @media (max-width: 900px) {
+      .legal-layout { grid-template-columns: 1fr; }
+      .legal-nav { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .legal-nav { grid-template-columns: 1fr; }
+      .legal-section { padding: 20px 16px; }
+      .legal-table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page wrap" id="sayfa-basi">
+    <div class="tiny">Yasal bilgilendirme merkezi</div>
+    <h1>Haklarınız ve<br>süreçlerimiz.</h1>
+    <p class="lead muted">Kişisel veriler, çerezler, çevrim içi alışveriş ve iade süreçleri için hazırlanan metinlere aşağıdaki başlıklardan ulaşabilirsiniz.</p>
+
+    <aside class="card legal-notice" role="note" aria-label="Eksik tescil bilgisi">
+      <strong>Ticaret sicil bilgisi henüz eklenmedi.</strong>
+      <p class="muted">Mağaza adresi, telefon, e-posta, ödeme (İyzico), kargo (Yurtiçi Kargo) ve çerez listesi doldurulmuştur. Resmi ticaret unvanı, MERSİS, vergi dairesi/numarası ve KEP satırları ticaret sicil belgesinden eklenmeli; hukuk danışmanı satış açılmadan önce metni onaylamalıdır.</p>
+      <div class="legal-meta">
+        <span class="chip chip-gold">Sürüm: 2026-11</span>
+        <span class="chip">Son güncelleme: 18 Kasım 2026</span>
+      </div>
+    </aside>
+
+    <div class="legal-layout">
+      <nav class="card legal-nav" aria-label="Yasal metinler">
+        <a href="#kvkk">KVKK aydınlatma</a>
+        <a href="#acik-riza">Reçete / açık rıza</a>
+        <a href="#gizlilik">Gizlilik politikası</a>
+        <a href="#cerez">Çerez politikası</a>
+        <a href="#on-bilgilendirme">Satış ön bilgilendirme</a>
+        <a href="#mesafeli-satis">Mesafeli satış sözleşmesi</a>
+        <a href="#cayma-iade">Cayma ve iade</a>
+        <a href="#iletisim">Veri sorumlusu iletişim</a>
+      </nav>
+
+      <div class="legal-document">
+        <section class="card legal-section" id="kvkk" aria-labelledby="kvkk-baslik">
+          <div class="tiny">Kişisel veriler</div>
+          <h2 id="kvkk-baslik">KVKK Aydınlatma Metni</h2>
+          <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) kapsamında veri sorumlusu Çevik Optik (Kale Mah. Cuma Cad. No:17, 16450 Kestel / Bursa) olarak, kişisel verilerinizi aşağıda açıklanan kapsamda işliyoruz. Resmi ticaret unvanı sicil belgesiyle teyit edilerek bu cümleye işlenecektir.</p>
+
+          <h3>Hangi verileri, hangi amaçlarla işliyoruz?</h3>
+          <ul>
+            <li><strong>Kimlik ve iletişim:</strong> Ad, soyad, telefon, e-posta ve teslimat/fatura adresi; üyelik, sipariş, teslimat, müşteri desteği ve bilgilendirme süreçleri için.</li>
+            <li><strong>Müşteri işlem ve finans:</strong> Sipariş, fatura, ödeme durumu, iade ve talep kayıtları; satışın kurulması ve yürütülmesi, muhasebe ve uyuşmazlık yönetimi için. Kart bilgilerinin tamamı tarafımızca saklanmaz; ödeme kuruluşu İyzico tarafından işlenir.</li>
+            <li><strong>İşlem güvenliği:</strong> IP adresi, oturum ve güvenlik kayıtları; bilgi güvenliği, hata ve kötüye kullanımın önlenmesi için.</li>
+            <li><strong>Pazarlama:</strong> Tercihler, izin kayıtları ve alışveriş geçmişi; yalnızca uygun hukuki sebep bulunduğunda kampanya ve kişiselleştirilmiş iletişim için.</li>
+            <li><strong>Sağlık / reçete verileri:</strong> Gözlük reçetesi, ölçüm ve cam parametreleri; yalnızca aşağıdaki özel nitelikli veri bölümünde açıklanan koşullarla, talep ettiğiniz optik ürünün hazırlanması için.</li>
+          </ul>
+
+          <h3>Hukuki sebepler</h3>
+          <p>Verileriniz; sözleşmenin kurulması veya ifası, hukuki yükümlülüklerin yerine getirilmesi, bir hakkın tesisi/kullanılması/korunması, temel haklarınıza zarar vermemek kaydıyla meşru menfaat ve gerekli hallerde açık rıza hukuki sebeplerine dayanılarak işlenebilir. Her veri ve amaç için doğru hukuki sebep, veri işleme envanterimizle eşleştirilmelidir.</p>
+
+          <h3>Toplama yöntemi ve alıcı grupları</h3>
+          <p>Veriler; internet sitesi, üyelik ve sipariş formları, e-posta, telefon, mağaza, çerezler ve hizmet sağlayıcı sistemleri üzerinden otomatik veya kısmen otomatik yollarla toplanabilir. Gerektiği ölçüde kargo şirketi Yurtiçi Kargo, ödeme kuruluşu İyzico, barındırma ve bilişim desteği sağlayıcıları, yetkili kamu kurumları ve hukuk/mali danışmanlarla paylaşılabilir.</p>
+          <p>Yurt dışı aktarım: yazı tipleri Google Fonts, yüz analizi modeli Google Cloud / jsDelivr, ürün görselleri şu an Unsplash CDN üzerinden yüklenebilir. E-posta (Resend) ve dosya saklama (S3 uyumlu depolama) bağlandığında ilgili sağlayıcının bulunduğu ülkeye aktarım KVKK m.9 çerçevesinde ayrıca belgelenir.</p>
+
+          <h3>Saklama süreleri ve haklarınız</h3>
+          <p>Saklama: üyelik ve iletişim kayıtları hesap silinene veya talep edilene kadar; sipariş/fatura 10 yıl (TTK ve vergi mevzuatı); reçete/sağlık verisi ilgili siparişin ifası ve yasal saklama süresi kadar; güvenlik logları en fazla 2 yıl. Süre bitince silme, yok etme veya anonimleştirme uygulanır.</p>
+          <p>KVKK m.11 kapsamında verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, amacına uygun kullanılıp kullanılmadığını öğrenme, aktarılan kişileri bilme, düzeltme, silme/yok etme, bu işlemlerin alıcılara bildirilmesini isteme, otomatik analiz sonucuna itiraz ve zararın giderilmesini talep etme haklarına sahipsiniz. Başvurunuzu <a href="#iletisim"><u>iletişim bölümündeki</u></a> kanallardan iletebilirsiniz.</p>
+          <p class="review-callout"><strong>Hukuki inceleme:</strong> Veri kategorileri, hukuki sebepler, gerçek alıcılar, yurt dışı aktarım mekanizması, saklama süreleri ve başvuru yöntemi işletmenin fiilî süreçleriyle doğrulanmalıdır.</p>
+          <a class="back-top" href="#sayfa-basi">↑ Başa dön</a>
+        </section>
+
+        <section class="card legal-section" id="acik-riza" aria-labelledby="riza-baslik">
+          <div class="tiny">Özel nitelikli kişisel veri</div>
+          <h2 id="riza-baslik">Reçete Verisi ve Açık Rıza Metni</h2>
+          <p>Gözlük reçetesi ve reçetede yer alan sağlık/ölçüm bilgileri özel nitelikli kişisel veri olabilir. Çevik Optik, yüklediğiniz reçeteyi ve verdiğiniz ölçüleri yalnızca seçtiğiniz camın hazırlanması, siparişin doğrulanması, satış sonrası destek ve mevzuattan doğan yükümlülükler amaçlarıyla işler.</p>
+          <p>İşlenecek veri örnekleri: reçete görseli (JPEG/PNG/PDF), sferik/silindirik değer, aks, pupilla mesafesi ve yakın ek değer. Veriler yalnızca görevli optisyen/personel ve zorunlu hizmet sağlayıcılarla (cam atölyesi, barındırma/S3) ihtiyaç kadar paylaşılır.</p>
+          <p>Açık rızanız özgür iradenizle verilir; belirli ve bilgilendirilmiş olmalıdır. Rızanızı geleceğe etkili olarak her zaman geri alabilirsiniz. Rıza vermez veya geri alırsanız reçeteli cam online hazırlanmaz; çerçeve denemesi ve reçete teslimi Kestel mağazasında yapılabilir.</p>
+
+          <div class="consent-example" role="group" aria-labelledby="riza-ornek-baslik">
+            <h3 id="riza-ornek-baslik">Erişilebilir açık rıza kontrolü örneği</h3>
+            <div class="check-row">
+              <input type="checkbox" id="recete-rizasi" name="recete_rizasi" aria-describedby="recete-rizasi-aciklama" />
+              <div>
+                <label for="recete-rizasi">Reçetemdeki özel nitelikli kişisel verilerin yukarıdaki amaçlarla işlenmesine açık rıza veriyorum.</label>
+                <p class="muted" id="recete-rizasi-aciklama">Bu kutu önceden işaretlenmemelidir. Rıza kaydı; metin sürümü, zaman ve ispat bilgileriyle tutulmalıdır. Pazarlama izniyle birleştirilmemelidir.</p>
+              </div>
+            </div>
+          </div>
+          <p class="review-callout"><strong>Hukuki inceleme:</strong> Sağlık verisinin açık rıza dışındaki işleme şartları, sır saklama yükümlülüğü bulunan kişiler, hizmetin rızaya bağlanıp bağlanamayacağı, saklama süresi ve yurt dışı aktarım ayrıca değerlendirilmelidir.</p>
+          <a class="back-top" href="#sayfa-basi">↑ Başa dön</a>
+        </section>
+
+        <section class="card legal-section" id="gizlilik" aria-labelledby="gizlilik-baslik">
+          <div class="tiny">Site ve hesap güvenliği</div>
+          <h2 id="gizlilik-baslik">Gizlilik Politikası</h2>
+          <p>Bu politika, internet sitemizi ziyaret ettiğinizde veya mağazamızdan hizmet aldığınızda bilgilerinizi nasıl koruduğumuzu müşterilerimizin anlayabileceği şekilde açıklar.</p>
+          <ul>
+            <li>Yalnızca belirli ve meşru amaçlar için gerekli veriyi toplarız.</li>
+            <li>Erişimleri görevle sınırlar, uygun teknik ve idari güvenlik önlemleri uygularız.</li>
+            <li>Şifrenizi düz metin olarak saklamamamız; aktarımda güncel şifreleme kullanmamız gerekir.</li>
+            <li>Hizmet sağlayıcılarımızdan gizlilik, güvenlik ve amaçla sınırlılık yükümlülükleri bekleriz.</li>
+            <li>Bir veri ihlali tespit edilirse olay müdahale planımızı işletir, gerekli bildirimleri yaparız.</li>
+          </ul>
+          <h3>Üçüncü taraf bağlantıları ve çocuklar</h3>
+          <p>Başka sitelere verilen bağlantıların kendi gizlilik koşulları bulunur. 18 yaşından küçükler için üyelik, reçete yükleme ve sipariş veli/vasi onayıyla mağaza sürecinde yürütülür; çocuğun üstün yararı gözetilir.</p>
+          <h3>Politika değişiklikleri</h3>
+          <p>Önemli değişiklikleri bu sayfada ve gerektiğinde e-posta ile duyururuz. Yürürlükteki sürüm sayfanın üstündeki 2026-11 kaydıdır.</p>
+          <p class="review-callout"><strong>Hukuki/teknik inceleme:</strong> Güvenlik ifadeleri gerçek kontroller, olay müdahale planı, çocuk kullanıcı süreci ve tedarikçi sözleşmeleriyle doğrulanmalıdır.</p>
+          <a class="back-top" href="#sayfa-basi">↑ Başa dön</a>
+        </section>
+
+        <section class="card legal-section" id="cerez" aria-labelledby="cerez-baslik">
+          <div class="tiny">Tarayıcı tercihleri</div>
+          <h2 id="cerez-baslik">Çerez Politikası</h2>
+          <p>Çerezler, siteyi kullanırken tarayıcınıza kaydedilen küçük dosyalardır. Zorunlu olmayan çerezleri yalnızca tercihiniz sonrasında çalıştırmalıyız; “reddet” seçeneği “kabul et” kadar kolay erişilebilir olmalıdır.</p>
+          <table class="legal-table">
+            <thead>
+              <tr><th>Kategori</th><th>Amaç</th><th>Örnek süre / sağlayıcı</th><th>Tercih</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Zorunlu</td><td>Oturum jetonu, sepet, favori, adres ve satış ayarı (localStorage: cevik_api_token, cevik_session, cevik_cart, cevik_wishlist, cevik_addresses, cevik_settings, cevik_views)</td><td>Oturum / hesap silene kadar · birinci taraf</td><td>Site çalışması için gerekli</td></tr>
+              <tr><td>Tercih</td><td>Çerez tercih kaydı (cevik_cookie_preferences)</td><td>Siz silene kadar · birinci taraf</td><td>Seçiminizi hatırlamak için</td></tr>
+              <tr><td>Analitik</td><td>Şu an üçüncü taraf analitik çerezi yok. Banner’da “tümüne izin” ileride eklenecek ölçüm için saklanır.</td><td>Yok</td><td>Önceden onay</td></tr>
+              <tr><td>Pazarlama</td><td>Reklam / izleme pikseli kullanılmıyor.</td><td>Yok</td><td>Önceden onay</td></tr>
+            </tbody>
+          </table>
+          <h3>Tercihlerinizi yönetme</h3>
+          <p>Seçimlerinizi sayfa altındaki “Çerez tercihleri” bağlantısından dilediğiniz zaman değiştirebilirsiniz. Tarayıcı ayarlarından da silebilirsiniz; zorunlu depolamanın silinmesi giriş ve sepeti bozabilir.</p>
+          <p class="review-callout"><strong>Hukuki/teknik inceleme:</strong> Gerçek çerez taraması yapılmalı; çerez adı, sağlayıcı, amaç, süre, birinci/üçüncü taraf ve yurt dışı aktarım bilgileri tek tek doldurulmalı; izin yönetim aracının çerezleri onaydan önce engellediği test edilmelidir.</p>
+          <a class="back-top" href="#sayfa-basi">↑ Başa dön</a>
+        </section>
+
+        <section class="card legal-section" id="on-bilgilendirme" aria-labelledby="onbilgi-baslik">
+          <div class="tiny">Sipariş öncesi</div>
+          <h2 id="onbilgi-baslik">Mesafeli Satış Ön Bilgilendirme Formu</h2>
+          <p><strong>Satıcı:</strong> Çevik Optik · MERSİS ve vergi kimliği ticaret sicil belgesinden eklenecektir<br />
+          <strong>Adres:</strong> Kale Mah. Cuma Cad. No:17, 16450 Kestel / Bursa · <strong>Telefon:</strong> 0224 372 50 24 · <strong>E-posta:</strong> macevik@hotmail.com<br />
+          <strong>Alıcı:</strong> Sipariş anında kayıttaki ad, telefon, e-posta ve teslimat adresi yazılır.</p>
+
+          <h3>Sipariş ve ödeme özeti</h3>
+          <table class="legal-table">
+            <tbody>
+              <tr><th>Sipariş / tarih</th><td>Ödeme adımında sipariş numarası ve tarih gösterilir.</td></tr>
+              <tr><th>Ürünler ve nitelikleri</th><td>Sepetteki ürün adı, renk, adet ve birim fiyat.</td></tr>
+              <tr><th>Ara toplam / indirim</th><td>Sepet ara toplamı ve varsa indirim.</td></tr>
+              <tr><th>Kargo / vergi</th><td>2500 ₺ altı 89 ₺ kargo; üzeri ücretsiz. Fiyatlar KDV dahildir.</td></tr>
+              <tr><th>Toplam bedel</th><td>Türk Lirası (TRY), vergiler dahil.</td></tr>
+              <tr><th>Ödeme yöntemi</th><td>İyzico (kart) veya kapıda ödeme — ödeme adımında seçilir.</td></tr>
+              <tr><th>Teslimat</th><td>Yurtiçi Kargo · tahmini 1–3 iş günü (Bursa’da daha hızlı olabilir).</td></tr>
+            </tbody>
+          </table>
+          <p>Alıcı, sipariş onayından önce ürünün temel nitelikleri, toplam fiyat, ek masraflar, ödeme ve teslimat koşulları, cayma hakkı ve başvuru yolları hakkında bilgilendirildiğini; siparişin ödeme yükümlülüğü doğurduğunu kabul eder.</p>
+          <h3>Cayma ve istisnalar hakkında ön bilgi</h3>
+          <p>Genel kural olarak tüketici, malı teslim aldığı tarihten itibaren 14 gün içinde gerekçe göstermeden cayabilir. Ancak kişiye özel ölçü veya reçeteye göre işlenen camlar ve tüketicinin istekleri doğrultusunda kişiselleştirilen ürünler bakımından yasal istisna uygulanabilir. Standart çerçevenin reçeteli camdan ayrılabilir olup olmadığı ve iade kapsamı somut ürüne göre belirtilmelidir.</p>
+          <p>Cayma bildirimi için: macevik@hotmail.com, Kale Mah. Cuma Cad. No:17, 16450 Kestel / Bursa veya <a href="iletisim.html">iletişim formu</a>. Şikâyet ve uyuşmazlıklarda tüketici hakem heyeti veya tüketici mahkemesine, yürürlükteki parasal sınır ve yetki kuralları çerçevesinde başvurulabilir.</p>
+          <p class="review-callout"><strong>Hukuki inceleme:</strong> Ön bilgilendirme sipariş verilmeden önce kalıcı veri saklayıcısıyla sunulmalı; ürün bazlı istisna, teslim süresi, ek masraflar, hakem heyeti bilgisi ve onay kayıtları doğrulanmalıdır.</p>
+          <a class="back-top" href="#sayfa-basi">↑ Başa dön</a>
+        </section>
+
+        <section class="card legal-section" id="mesafeli-satis" aria-labelledby="sozlesme-baslik">
+          <div class="tiny">Sözleşme şablonu</div>
+          <h2 id="sozlesme-baslik">Mesafeli Satış Sözleşmesi</h2>
+          <p><strong>1. Taraflar.</strong> İşbu sözleşme, sipariş onay tarihinde bir tarafta Çevik Optik, Kale Mah. Cuma Cad. No:17, 16450 Kestel / Bursa, macevik@hotmail.com (“Satıcı”), diğer tarafta siparişteki alıcı adı, adresi ve e-postası (“Alıcı”) arasında elektronik ortamda kurulmuştur.</p>
+          <p><strong>2. Konu.</strong> Sözleşmenin konusu, Alıcı’nın sipariş numaralı kaydındaki ürünlerin satışı, teslimi ve tarafların 6502 sayılı Kanun ile Mesafeli Sözleşmeler Yönetmeliği kapsamındaki hak ve yükümlülükleridir.</p>
+          <p><strong>3. Ürün ve bedel.</strong> Ürünlerin temel nitelikleri, adetleri, vergiler dâhil satış bedeli, indirim, kargo ve toplam ödeme sipariş özetinde gösterilir. Para birimi Türk Lirası’dır.</p>
+          <p><strong>4. Ödeme ve teslim.</strong> Ödeme İyzico veya kapıda ödeme ile yapılır. Ürün, yasal azami süre aşılmamak üzere tahmini 1–3 iş günü içinde teslimat adresine Yurtiçi Kargo aracılığıyla teslim edilir. İfa imkânsızlaşırsa tüketici mevzuatındaki bildirim ve bedel iadesi yükümlülükleri uygulanır.</p>
+          <p><strong>5. Alıcı yükümlülükleri.</strong> Alıcı, teslimat bilgilerini ve reçete/ölçü bilgilerini doğru vermelidir. Paket tesliminde görünür hasar varsa taşıyıcı kaydı tutulması incelemeyi kolaylaştırır; bu kaydın bulunmaması tüketicinin kanuni haklarını kendiliğinden ortadan kaldırmaz.</p>
+          <p><strong>6. Cayma hakkı.</strong> Alıcı, uygulanabilir olduğu ölçüde teslimden itibaren 14 gün içinde açık bir bildirimle cayabilir. Bildirim ve iade süreci <a href="#cayma-iade"><u>Cayma ve İade Politikası</u></a> bölümündedir.</p>
+          <p><strong>7. Cayma hakkı istisnaları.</strong> Tüketicinin istekleri veya kişisel ihtiyaçları doğrultusunda hazırlanan mallarda cayma hakkı bulunmayabilir. Reçeteye/kişisel ölçüye göre kesilmiş veya işlenmiş optik camlar bu kapsamda değerlendirilebilir. Hijyen gerekçeli istisnalar yalnızca mevzuattaki koşullar gerçekten oluştuğunda uygulanmalıdır.</p>
+          <p><strong>8. Ayıplı mal.</strong> Ürünün ayıplı olması hâlinde tüketicinin ücretsiz onarım, ayıpsız misliyle değişim, bedel indirimi veya sözleşmeden dönme dâhil kanuni seçimlik hakları saklıdır. Ticari garanti veya iade politikası bu hakları daraltmaz.</p>
+          <p><strong>9. Kişisel veriler.</strong> Kişisel veriler, <a href="#kvkk"><u>KVKK Aydınlatma Metni</u></a> uyarınca işlenir. Açık rıza gerektiren işlemler sözleşme kabulünden ayrı alınır.</p>
+          <p><strong>10. Uyuşmazlık.</strong> Taraflar öncelikle 0224 372 50 24, WhatsApp veya macevik@hotmail.com üzerinden çözüm arayabilir. Tüketicinin yetkili tüketici hakem heyeti ve tüketici mahkemesine başvuru hakları saklıdır.</p>
+          <p><strong>11. Yürürlük ve kayıt.</strong> Alıcı, ön bilgileri okuyup siparişin ödeme yükümlülüğü doğurduğunu açıkça onayladığında sözleşme kurulur. Sözleşmenin bir örneği Alıcı’ya e-posta ve hesap siparişleri sayfası ile gönderilir; 10 yıl erişilebilir tutulur.</p>
+          <p class="review-callout"><strong>Hukuki inceleme:</strong> Sözleşme; satış modeli, ürün tipleri, teslimat, kişiselleştirme, garanti, uyuşmazlık ve elektronik onay altyapısıyla birlikte madde madde doğrulanmalıdır.</p>
+          <a class="back-top" href="#sayfa-basi">↑ Başa dön</a>
+        </section>
+
+        <section class="card legal-section" id="cayma-iade" aria-labelledby="iade-baslik">
+          <div class="tiny">Satış sonrası</div>
+          <h2 id="iade-baslik">Cayma ve İade Politikası</h2>
+          <h3>Nasıl cayabilirsiniz?</h3>
+          <ol>
+            <li>Teslimden itibaren uygulanabilir 14 günlük süre içinde macevik@hotmail.com adresine, <a href="iletisim.html">iletişim formuna</a> veya Kale Mah. Cuma Cad. No:17, 16450 Kestel / Bursa adresine açık bir bildirim gönderin.</li>
+            <li>Bildirimde sipariş numarası, ad soyad, iade edilecek ürün ve tercih ettiğiniz iletişim bilgisini paylaşın. Gerekçe belirtmek zorunda değilsiniz.</li>
+            <li>Ürünü, cayma bildiriminizi izleyen yasal süre içinde aynı mağaza adresine veya bildirilecek Yurtiçi Kargo iade koduyla gönderin. Ürünü yalnızca niteliğini ve çalışmasını anlamak için mağazada inceleyebileceğiniz ölçüde kullanın.</li>
+          </ol>
+          <h3>İade bedeli ve masraflar</h3>
+          <p>Cayma hakkı geçerliyse tahsil edilen bedeller, mevzuattaki süre ve yöntemle, satın alırken kullandığınız ödeme aracına uygun biçimde iade edilir. Ayıplı veya yanlış üründe iade kargosunu satıcı karşılar. Cayma hakkının kullanıldığı standart iadede kargo masrafı alıcıya aittir; anlaşmalı taşıyıcı Yurtiçi Kargo’dur.</p>
+          <h3>İstisnalar</h3>
+          <p>Reçetenize, yüz/ölçü bilgilerinize veya özel tercihinize göre kesilmiş/işlenmiş camlar ve kişiselleştirilmiş ürünler cayma hakkı dışında olabilir. Standart, yeniden satışa uygun çerçeveler için durum ayrıca değerlendirilir. Ambalajı açılan ürünlere yalnızca mevzuatta açıkça karşılığı bulunan hijyen istisnası uygulanabilir; her gözlük otomatik olarak hijyen istisnasına girmez.</p>
+          <h3>Ayıplı, yanlış veya hasarlı ürün</h3>
+          <p>Yanlış, eksik ya da ayıplı ürünlerde macevik@hotmail.com veya 0224 372 50 24 üzerinden bize ulaşın. Fotoğraf veya taşıyıcı tutanağı incelemeyi hızlandırabilir; bunların sunulmaması kanuni haklarınızı otomatik olarak kaldırmaz. Ayıplı mala ilişkin seçimlik haklarınız cayma hakkından ayrıdır.</p>
+          <p class="review-callout"><strong>Hukuki inceleme:</strong> 14 günlük süreler, bedel iadesi zamanı, kargo masrafı, değer azalması, cam/çerçeve ayrımı, kişiye özel üretim ve hijyen istisnası güncel mevzuat ve gerçek operasyonla netleştirilmelidir.</p>
+          <a class="back-top" href="#sayfa-basi">↑ Başa dön</a>
+        </section>
+
+        <section class="card legal-section" id="iletisim" aria-labelledby="iletisim-baslik">
+          <div class="tiny">Başvuru ve iletişim</div>
+          <h2 id="iletisim-baslik">Veri Sorumlusu İletişim Bilgileri</h2>
+          <div class="contact-box">
+            <p><strong>Veri sorumlusu:</strong> Çevik Optik (resmi ticaret unvanı sicil belgesinden eklenecektir)<br />
+            <strong>MERSİS / vergi bilgisi:</strong> Ticaret sicil belgesi bekleniyor<br />
+            <strong>Adres:</strong> Kale Mah. Cuma Cad. No:17, 16450 Kestel / Bursa<br />
+            <strong>KVKK başvuru e-postası:</strong> macevik@hotmail.com<br />
+            <strong>KEP:</strong> Henüz tanımlanmadı; başvurular e-posta ve mağaza adresi üzerinden alınır<br />
+            <strong>Telefon:</strong> 0224 372 50 24<br />
+            <strong>Başvuru:</strong> <a href="iletisim.html">İletişim formu</a> veya yazılı başvuru</p>
+          </div>
+          <p>Başvurunuzda kimliğinizi doğrulamaya yetecek bilgi ile talebinizi açıkça belirtin. Güvenliğiniz için gereğinden fazla kimlik belgesi göndermeyin. Başvurular, KVKK ve ilgili başvuru usulleri çerçevesinde mümkün olan en kısa sürede ve en geç yasal süre içinde yanıtlanır.</p>
+          <p>İlgili kişi başvurusunun reddedilmesi, yanıtın yetersiz bulunması veya süresinde yanıt verilmemesi hâlinde Kişisel Verileri Koruma Kuruluna şikâyet hakkının koşulları saklıdır.</p>
+          <p class="review-callout"><strong>Hukuki inceleme:</strong> Unvan, adres, KEP/e-posta, VERBİS bilgisi, kimlik doğrulama yöntemi, başvuru formu ve iç yanıt süreci kesinleştirilmelidir.</p>
+          <a class="back-top" href="#sayfa-basi">↑ Başa dön</a>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

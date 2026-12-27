@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ürünler — Çevik Optik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="page wrap">
+    <div class="tiny">Koleksiyon</div>
+    <h1 style="font-size:clamp(2rem,4vw,3.2rem)">Çerçeveler ve güneş</h1>
+    <p class="muted" id="cat-lead">Filtreleyin, karşılaştırın, koleksiyonu keşfedin.</p>
+
+    <div class="catalog">
+      <aside class="card filters">
+        <h3>Filtreler</h3>
+        <div class="filter-group" id="f-cat"></div>
+        <div class="filter-group" id="f-brand"></div>
+        <div class="filter-group">
+          <h4>Cinsiyet</h4>
+          <label><input type="checkbox" name="gender" value="unisex" /> Unisex</label>
+          <label><input type="checkbox" name="gender" value="kadin" /> Kadın</label>
+          <label><input type="checkbox" name="gender" value="erkek" /> Erkek</label>
+          <label><input type="checkbox" name="gender" value="cocuk" /> Çocuk</label>
+        </div>
+        <div class="filter-group">
+          <h4>Form</h4>
+          <label><input type="checkbox" name="shape" value="kare" /> Kare</label>
+          <label><input type="checkbox" name="shape" value="yuvarlak" /> Yuvarlak</label>
+          <label><input type="checkbox" name="shape" value="dikdortgen" /> Dikdörtgen</label>
+          <label><input type="checkbox" name="shape" value="kedi" /> Kedi göz</label>
+          <label><input type="checkbox" name="shape" value="aviator" /> Aviator</label>
+          <label><input type="checkbox" name="shape" value="oval" /> Oval</label>
+          <label><input type="checkbox" name="shape" value="wrap" /> Spor (wrap)</label>
+        </div>
+        <div class="filter-group" id="f-price">
+          <h4>Fiyat (₺)</h4>
+          <div class="range">
+            <input type="number" id="minp" placeholder="Min" min="0" />
+            <input type="number" id="maxp" placeholder="Max" min="0" />
+          </div>
+        </div>
+        <button class="btn btn-ghost btn-sm" type="button" id="reset">Filtreleri temizle</button>
+      </aside>
+      <section>
+        <div class="toolbar">
+          <div class="muted" id="count"></div>
+          <select id="sort">
+            <option value="featured">Öne çıkan</option>
+            <option value="price-asc">Fiyat artan</option>
+            <option value="price-desc">Fiyat azalan</option>
+            <option value="rating">Puan</option>
+            <option value="new">Yeni</option>
+          </select>
+        </div>
+        <div class="grid-3" id="grid"></div>
+      </section>
+    </div>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>

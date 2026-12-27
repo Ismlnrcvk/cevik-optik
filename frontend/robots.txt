@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /sepet.html
+Disallow: /siparis.html
+Disallow: /profil.html
+Disallow: /odeme-sonuc.html
+Disallow: /api/
+
+Sitemap: /sitemap.xml

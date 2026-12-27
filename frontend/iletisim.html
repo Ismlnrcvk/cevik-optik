@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mağaza ve iletişim — Çevik Optik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="page wrap">
+    <div class="tiny">Kestel / Bursa</div>
+    <h1>Mağazaya gelin,<br>yüzünüze bakılsın.</h1>
+    <p class="lead muted">Pupilla mesafesi, çerçeve denemesi ve cam seçimi 20 dakikada biter. Randevu şart değil; yoğun saatlerde yazmanız yeterli.</p>
+
+    <div class="grid-2 section" style="margin-top:36px">
+      <div class="card" style="padding:24px">
+        <h3>Adres</h3>
+        <p>Kale Mah. Cuma Cad. No:17<br>16450 Kestel / Bursa</p>
+        <p><b>0224 372 50 24</b><br>macevik@hotmail.com</p>
+        <p class="muted">Pzt–Cmt 09:00–19:00<br>Pazar kapalı</p>
+        <a class="btn btn-primary" href="https://wa.me/902243725024" target="_blank" rel="noopener">WhatsApp ile yaz</a>
+        <a class="btn btn-ghost" href="https://maps.google.com/?q=Kale+Mah.+Cuma+Cad.+No:17+Kestel+Bursa" target="_blank" rel="noopener">Haritada aç</a>
+      </div>
+      <div class="card" style="padding:24px">
+        <h3>Mesaj bırakın</h3>
+        <form id="contact-form">
+          <div class="field"><label>Adınız</label><input name="name" required></div>
+          <div class="field"><label>E-posta</label><input type="email" name="email" required></div>
+          <div class="field"><label>Konu</label>
+            <select name="topic">
+              <option>Randevu</option>
+              <option>Cam danışmanlığı</option>
+              <option>Sipariş</option>
+              <option>Diğer</option>
+            </select>
+          </div>
+          <div class="field"><label>Mesaj</label><textarea name="msg" required placeholder="Kısaca yazın"></textarea></div>
+          <p class="muted">Bu alana reçete, göz numarası veya sağlık bilgisi yazmayın. Reçete için profilinizdeki güvenli yükleme alanını kullanın.</p>
+          <button class="btn btn-primary" type="submit">Gönder</button>
+          <p class="muted" id="contact-ok" hidden>Mesajınız alındı. Mesai saatleri içinde dönüş yapacağız.</p>
+        </form>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="tiny">Son baktıklarınız</div>
+          <h2>Kaldığınız yerden</h2>
+        </div>
+      </div>
+      <div class="grid-4" id="recent"></div>
+    </section>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      await CevikStore.ready;
+      const recent = CevikStore.recentViews();
+      const box = document.getElementById("recent");
+      box.innerHTML = recent.length
+        ? recent.slice(0, 4).map(CevikUI.productCard).join("")
+        : `<p class="muted">Henüz ürün incelemediniz.</p>`;
+      document.getElementById("contact-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const fd = new FormData(e.target);
+        try {
+          await CevikApi.request("/contact", {
+            method: "POST",
+            body: JSON.stringify({
+              name: fd.get("name"),
+              email: fd.get("email"),
+              topic: fd.get("topic"),
+              message: fd.get("msg")
+            })
+          });
+          document.getElementById("contact-ok").hidden = false;
+          e.target.reset();
+          CevikUI.toast("Mesaj alındı");
+        } catch (error) {
+          CevikUI.toast(error.message);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

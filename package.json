@@ -1,0 +1,37 @@
+{
+  "name": "cevik-optik",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Çevik Optik e-ticaret sitesi ve PostgreSQL API",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev": "node --watch backend/server.js",
+    "start": "node backend/server.js",
+    "db:migrate": "node backend/scripts/migrate.js",
+    "db:seed": "node backend/scripts/seed.js",
+    "db:setup": "npm run db:migrate && npm run db:seed",
+    "db:demo-sales": "node backend/scripts/demo-sales.js",
+    "admin:create": "node backend/scripts/create-admin.js",
+    "db:import-excel": "node backend/scripts/import-excel.js",
+    "test": "node backend/scripts/seed.js && node --test --test-concurrency=1 backend/tests/*.test.js",
+    "check": "node --check backend/server.js && node --check frontend/js/store.js && node --check frontend/js/api.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "@aws-sdk/client-s3": "^3.883.0",
+    "@aws-sdk/s3-request-presigner": "^3.883.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "exceljs": "^4.4.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "iyzipay": "^2.0.64",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3"
+  },
+  "overrides": {
+    "uuid": "^11.1.1",
+    "qs": "^6.16.0"
+  }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profil — Çevik Optik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="page wrap">
+    <div class="tiny">Hesap</div>
+    <h1 style="font-size:clamp(2rem,4vw,3.2rem)">Merhaba, <span id="hi"></span></h1>
+    <div class="profile">
+      <aside class="card" style="padding:12px">
+        <nav class="side-nav">
+          <button type="button" class="on" data-pane="info">Bilgilerim</button>
+          <button type="button" data-pane="orders">Siparişlerim</button>
+          <button type="button" data-pane="prescriptions">Reçetelerim</button>
+          <button type="button" data-pane="addr">Adreslerim</button>
+          <button type="button" data-pane="fav">Favoriler</button>
+          <button type="button" id="logout">Çıkış yap</button>
+        </nav>
+      </aside>
+      <div>
+        <section class="card pane on" id="pane-info"></section>
+        <section class="card pane" id="pane-orders"></section>
+        <section class="card pane" id="pane-prescriptions"></section>
+        <section class="card pane" id="pane-addr"></section>
+        <section class="card pane" id="pane-fav"></section>
+      </div>
+    </div>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/uploads.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

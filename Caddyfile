@@ -1,0 +1,29 @@
+{
+	email {$ACME_EMAIL:admin@example.com}
+}
+
+{$SITE_ADDRESS:http://localhost} {
+	encode zstd gzip
+
+	@health path /health
+	handle @health {
+		rewrite * /api/health
+		reverse_proxy app:5500
+	}
+
+	handle {
+		reverse_proxy app:5500
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+
+	log {
+		output stdout
+		format json
+	}
+}
