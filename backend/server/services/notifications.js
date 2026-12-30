@@ -20,7 +20,7 @@ async function log({ userId, orderId, channel, provider, template, recipient, st
   await db.query(
     `INSERT INTO notification_logs
      (user_id,order_id,channel,provider,template_key,recipient_masked,status,provider_message_id,error_message,sent_at)
-     VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,CASE WHEN $7='sent' THEN NOW() END)`,
+     VALUES ($1,$2,$3,$4,$5,$6,$7::varchar,$8,$9,CASE WHEN $7::varchar='sent' THEN NOW() END)`,
     [userId, orderId, channel, provider, template, mask(recipient), status, messageId || null, error || null]
   );
 }
